@@ -37,7 +37,7 @@
     "@eslint/js": "latest",
     "@qwik-ui/headless": "^0.8.2",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "eslint": "10.15.0",
     "eslint-plugin-qwik": "^1.20.4",
     "globals": "17.14.0",
