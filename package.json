@@ -8,6 +8,7 @@
   "private": true,
   "type": "module",
   "overrides": {
+    "css-what": "^8.1.0",
     "glob": "^14.0.8",
     "sharp": "0.35.6",
     "minimatch": "^11.0.1",
