@@ -139,7 +139,7 @@ AE3-Portfolio-Cloud-DevOps/
 
 ### Prerequisites
 
-- **Node.js** 24+ and npm (matches GitHub Actions)
+- **Node.js** 26+ and npm (matches GitHub Actions)
 - Git
 
 ### Installation
@@ -254,7 +254,7 @@ The site is automatically deployed via GitHub Actions on every push to `main`.
 **Workflows:** `.github/workflows/static.yml` (Pages deploy) and `.github/workflows/ci.yml` (PR/push verify)
 
 ```yaml
-- Node 24, npm ci, npm run build:pages
+- Node 26, npm ci, npm run build:pages
 - Upload dist/AE3-Portfolio-Cloud-DevOps to GitHub Pages
 ```
 

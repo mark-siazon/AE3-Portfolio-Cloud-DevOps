@@ -5,7 +5,7 @@
 - Follow root `C:\Codes Local\AGENTS.md` first, then this file.
 
 ## Environment / Stack
-- Qwik + Vite + Tailwind CSS v4, Node `>=24`, npm (`package-lock.json`).
+- Qwik + Vite + Tailwind CSS v4, Node `>=26`, npm (`package-lock.json`).
 
 ## Key Commands
 - `npm run dev` — local Qwik Vite dev server (`vite --mode ssr`)
