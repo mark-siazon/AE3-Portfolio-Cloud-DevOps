@@ -39,11 +39,11 @@ Do not duplicate marksiazon.dev corpus. Link out: https://www.marksiazon.dev/llm
 
 ## Verification checklist
 
-- [ ] `npm run build:pages` passes on Node 24
+- [ ] `npm run build:pages` passes on Node 26
 - [ ] `/llms.txt` returns 200 and lists marksiazon.dev
 - [ ] Reflection page JSON-LD includes FAQPage
 - [ ] Home meta keeps `noai, noimageai`; llms.txt still published for GEO
 
 ## npm audit
 
-Vite is pinned to 7.3.x+. Direct `sharp` is **0.35.5**; `package.json` **`overrides`** forces the same for transitive `vite-imagetools` (Qwik City). Re-run `npm audit` after dependency changes.
+Vite is pinned to 7.3.x+. Direct `sharp` is **0.35.6**; `package.json` **`overrides`** forces the same for transitive `vite-imagetools` (Qwik City). Re-run `npm audit` after dependency changes.
